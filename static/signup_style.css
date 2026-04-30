@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Grand+Hotel&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #fafafa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 350px;
+}
+
+.ig-form {
+    background-color: #fff;
+    border: 1px solid #dbdbdb;
+    border-radius: 1px;
+    padding: 40px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.ig-logo {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.ig-logo h1 {
+    font-family: 'Grand Hotel', cursive;
+    font-size: 51px;
+    font-weight: 400;
+    color: #262626;
+    letter-spacing: 0px;
+}
+
+.signup-subtitle {
+    color: #8e8e8e;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 20px;
+    margin-bottom: 20px;
+}
+
+.fb-signup-btn {
+    display: block;
+    width: 100%;
+    padding: 7px 16px;
+    background-color: #0095f6;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+}
+
+.fb-signup-btn:hover {
+    background-color: #1877f2;
+}
+
+.separator {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.separator .line {
+    flex: 1;
+    height: 1px;
+    background-color: #dbdbdb;
+}
+
+.separator span {
+    padding: 0 18px;
+    color: #8e8e8e;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.ig-form input {
+    width: 100%;
+    padding: 9px 8px;
+    margin-bottom: 6px;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+    background-color: #fafafa;
+    font-size: 12px;
+}
+
+.ig-form input:focus {
+    outline: none;
+    border-color: #a8a8a8;
+}
+
+.terms-text {
+    font-size: 12px;
+    color: #8e8e8e;
+    line-height: 16px;
+    margin: 10px 0;
+    text-align: center;
+}
+
+.terms-text a {
+    color: #00376b;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.terms-text a:hover {
+    text-decoration: underline;
+}
+
+.ig-form button[type="submit"] {
+    width: 100%;
+    padding: 7px 16px;
+    background-color: #0095f6;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.ig-form button[type="submit"]:hover {
+    background-color: #1877f2;
+}
+
+.login-box {
+    background-color: #fff;
+    border: 1px solid #dbdbdb;
+    border-radius: 1px;
+    padding: 25px 40px;
+    text-align: center;
+}
+
+.login-box p {
+    font-size: 14px;
+    color: #262626;
+}
+
+.login-box a {
+    color: #0095f6;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.login-box a:hover {
+    color: #00376b;
+}

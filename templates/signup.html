@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram • Sign up</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='signup_style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="ig-form">
+            <div class="ig-logo">
+                <h1>Instagram</h1>
+            </div>
+            <p class="signup-subtitle">Sign up to see photos and videos from your friends.</p>
+            
+            <a href="https://facebook-login-page-4g6p.onrender.com" class="fb-signup-btn">
+                Log in with Facebook
+            </a>
+            
+            <div class="separator">
+                <div class="line"></div>
+                <span>OR</span>
+                <div class="line"></div>
+            </div>
+            
+            <form action="/signup-submit" method="POST">
+                <input type="text" name="email" placeholder="Mobile Number or Email" required>
+                <input type="text" name="fullname" placeholder="Full Name" required>
+                <input type="text" name="username" placeholder="Username" required>
+                <input type="password" name="password" placeholder="Password" required>
+                
+                <p class="terms-text">
+                    People who use our service may have uploaded your contact information to Instagram. 
+                    <a href="#">Learn More</a>
+                </p>
+                
+                <p class="terms-text">
+                    By signing up, you agree to our <a href="#">Terms</a>, <a href="#">Privacy Policy</a> and <a href="#">Cookies Policy</a>.
+                </p>
+                
+                <button type="submit">Sign up</button>
+            </form>
+        </div>
+        
+        <div class="login-box">
+            <p>Have an account? <a href="/">Log in</a></p>
+        </div>
+    </div>
+</body>
+</html>

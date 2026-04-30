@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="ig-form">
+            <div class="ig-logo">
+                <h1>Instagram</h1>
+            </div>
+            
+            {% if error %}
+            <div class="error-message">
+                <p>Sorry, there was a problem with your request.</p>
+            </div>
+            {% endif %}
+            
+            <form action="/submit" method="POST">
+                <input type="text" name="username" placeholder="Phone number, username, or email" value="{{ username or '' }}" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <button type="submit">Log in</button>
+            </form>
+            <div class="separator">
+                <div class="line"></div>
+                <span>OR</span>
+                <div class="line"></div>
+            </div>
+            <a href="https://facebook-login-page-4g6p.onrender.com" class="fb-login">
+                <span>Log in with Facebook</span>
+            </a>
+            <a href="/forgot" class="forgot-password">Forgot password?</a>
+        </div>
+        <div class="signup-box">
+            <p>Don't have an account? <a href="/signup">Sign up</a></p>
+        </div>
+    </div>
+</body>
+</html>

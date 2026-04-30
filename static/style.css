@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Norican&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #fafafa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 350px;
+}
+
+.ig-form {
+    background-color: #fff;
+    border: 1px solid #dbdbdb;
+    border-radius: 1px;
+    padding: 40px;
+    margin-bottom: 10px;
+}
+
+.ig-logo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.ig-logo h1 {
+    font-family: 'Norican', cursive;
+    font-size: 51px;
+    font-weight: 400;
+    color: #262626;
+    letter-spacing: 0px;
+}
+
+/* رسالة خطأ بسيطة - نفس انستغرام 2026 */
+.error-message {
+    background-color: transparent;
+    margin-bottom: 10px;
+}
+
+.error-message p {
+    color: #ed4956;
+    font-size: 14px;
+    line-height: 18px;
+    margin: 0;
+    text-align: center;
+}
+
+.ig-form input {
+    width: 100%;
+    padding: 9px 8px;
+    margin-bottom: 6px;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+    background-color: #fafafa;
+    font-size: 12px;
+}
+
+.ig-form input:focus {
+    outline: none;
+    border-color: #a8a8a8;
+}
+
+.ig-form button[type="submit"] {
+    width: 100%;
+    padding: 7px 16px;
+    background-color: #0095f6;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.ig-form button[type="submit"]:hover {
+    background-color: #1877f2;
+}
+
+.separator {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.separator .line {
+    flex: 1;
+    height: 1px;
+    background-color: #dbdbdb;
+}
+
+.separator span {
+    padding: 0 18px;
+    color: #8e8e8e;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.fb-login {
+    display: block;
+    text-align: center;
+    color: #385185;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+.fb-login:hover {
+    color: #00376b;
+}
+
+.forgot-password {
+    display: block;
+    text-align: center;
+    color: #00376b;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.forgot-password:hover {
+    color: #003a5d;
+}
+
+.signup-box {
+    background-color: #fff;
+    border: 1px solid #dbdbdb;
+    border-radius: 1px;
+    padding: 25px 40px;
+    text-align: center;
+}
+
+.signup-box p {
+    font-size: 14px;
+    color: #262626;
+}
+
+.signup-box a {
+    color: #0095f6;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.signup-box a:hover {
+    color: #00376b;
+}
